@@ -1,0 +1,160 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    display: flex;
+    background-color: rgb(113, 4, 17);
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+main{
+    padding: 10px;
+    display: flex;
+    background-color: white;
+    border-radius: 15px;
+    height: 500px;
+    width: 800px;
+    justify-content: space-between;
+}
+
+#shop{
+    height: 400px;
+    width: 450px
+}
+
+aside{
+    width: 300px;
+}
+
+h2{
+    text-align: end;
+}
+
+#cart{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    height: 350px;
+    border: outset crimson 2px;
+    background-color: rgb(70, 3, 11);
+    border-radius: 10px;
+}
+
+#buyButton{
+    box-sizing: border-box;
+    margin-top: 20px;
+    width: 100%;
+    height: 30px;
+    border: none;
+    border-radius: 10px;
+    background-color: crimson;
+    border: 3px solid rgb(113, 4, 26);
+    transition: 0.5s;
+}
+
+#buyButton:hover{
+    color: white;
+    background-color: rgb(165, 10, 41);
+    border: 3px solid rgb(113, 4, 17);
+    transform: translateY(-5px);
+    transition: 0.5s;
+}
+
+.item{
+    display: flex;
+    margin-top: 10px;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.item:hover{
+    color: white;
+    transform: translateY(-5px);
+    transition: 0.5s;
+}
+
+.leftPart{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: crimson;
+    height: 50px;
+    width: 400px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    transition: 0.5s;
+}
+
+.rightPart, .cartItemRightPart{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 50px;
+    background-color: crimson;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    transition: 0.5s;
+}
+
+.item:hover .leftPart, .item:hover .rightPart, .cartItem:hover .cartItemLeftPart, .cartItem:hover .cartItemRightPart{
+    background-color: rgb(165, 10, 41);
+}
+
+.item:hover .rightPart:hover, .cartItem:hover .cartItemRightPart:hover{
+    background-color: rgb(113, 4, 17);
+}
+
+.price, .cartItemPrice{
+    font-style: italic;
+    opacity: 0.8;
+}
+
+.addButton, .trashButton{
+    width: 50px;
+    height: 50px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    background-color: rgba(255, 255, 255, 0);
+    border: none;
+    transition: 0.5s;
+}
+
+.rightPart:hover .addButton, .cartItemRightPart:hover .trashButton{
+    filter: invert(100%);
+    transition: 0.5s;
+}
+
+/**/
+
+.cartItem{
+    display: flex;
+    margin-top: 7px;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.cartItem:hover{
+    color: white;
+    transform: translateY(-5px);
+    transition: 0.5s;
+}
+
+.cartItemLeftPart{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: crimson;
+    height: 50px;
+    width: 250px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    transition: 0.5s;
+}
